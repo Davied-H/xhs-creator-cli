@@ -1,0 +1,5 @@
+.xhs/
+node_modules/
+package-lock.json
+bin/
+.DS_Store

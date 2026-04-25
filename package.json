@@ -1,0 +1,35 @@
+{
+  "name": "xhs-creator-cli",
+  "private": false,
+  "version": "0.1.0",
+  "description": "Xiaohongshu creator platform CLI.",
+  "type": "module",
+  "bin": {
+    "xhs-creator-cli": "./scripts/xhs-install.mjs"
+  },
+  "files": [
+    "cmd/",
+    "internal/",
+    "scripts/",
+    "go.mod",
+    "go.sum",
+    "README.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "CLAUDE_CODE_CODEX_INSTALL.md",
+    "docs/",
+    "skills/"
+  ],
+  "scripts": {
+    "install:xhs": "node scripts/xhs-install.mjs",
+    "build:xhs": "go build -o bin/xhs ./cmd/xhs",
+    "login": "node scripts/xhs-login.mjs",
+    "probe:api": "node scripts/xhs-api-probe.mjs",
+    "probe:signed": "node scripts/xhs-signed-api-probe.mjs",
+    "explore:publish": "node scripts/xhs-explore-publish-api.mjs",
+    "validate:common": "node scripts/xhs-validate-common.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}
